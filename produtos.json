@@ -1,0 +1,21 @@
+[
+    {
+      "nome": "Camiseta Nerd",
+      "preco": 59.90,
+      "descricao": "Camiseta preta com estampa divertida de fórmulas matemáticas.",
+      "imagem": "imagens/camiseta.jpg"
+    },
+    {
+      "nome": "Caneca Programadora",
+      "preco": 39.90,
+      "descricao": "Caneca temática para programadores, perfeita para café.",
+      "imagem": "imagens/caneca.jpg"
+    },
+    {
+      "nome": "Mouse Gamer RGB",
+      "preco": 129.90,
+      "descricao": "Mouse gamer com iluminação RGB e alta precisão.",
+      "imagem": "imagens/mouse.jpg"
+    }
+  ]
+    
